@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel
 
 # Hotel Management System (POO Project)
@@ -28,3 +29,6 @@ This project was developed as a learning exercise to practice OOP concepts in a 
 
 ##  Author
 Julieta Natoli
+=======
+# HospitalPrivado
+>>>>>>> main

@@ -1,16 +1,30 @@
+<<<<<<< HEAD
 ﻿namespace Hoteleria
+=======
+﻿namespace HospitalPrivado
+>>>>>>> main
 {
     partial class Form1
     {
         /// <summary>
+<<<<<<< HEAD
         ///  Required designer variable.
+=======
+        /// Variable del diseñador necesaria.
+>>>>>>> main
         /// </summary>
         private System.ComponentModel.IContainer components = null;
 
         /// <summary>
+<<<<<<< HEAD
         ///  Clean up any resources being used.
         /// </summary>
         /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+=======
+        /// Limpiar los recursos que se estén usando.
+        /// </summary>
+        /// <param name="disposing">true si los recursos administrados se deben desechar; false en caso contrario.</param>
+>>>>>>> main
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -20,6 +34,7 @@
             base.Dispose(disposing);
         }
 
+<<<<<<< HEAD
         #region Windows Form Designer generated code
 
         /// <summary>
@@ -459,10 +474,258 @@
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
+=======
+        #region Código generado por el Diseñador de Windows Forms
+
+        /// <summary>
+        /// Método necesario para admitir el Diseñador. No se puede modificar
+        /// el contenido de este método con el editor de código.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.cargaMedicosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.cargaPacientesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.cargaEstudiosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.registroResultadosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.vistaGeneralToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.consultaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.btn_DescendienteHI = new System.Windows.Forms.Button();
+            this.btn_EspecialidadHI = new System.Windows.Forms.Button();
+            this.btn_DescendienteEsp = new System.Windows.Forms.Button();
+            this.btn_AscendenteEsp = new System.Windows.Forms.Button();
+            this.dataGridView2 = new System.Windows.Forms.DataGridView();
+            this.txt_NameEsp = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.txt_NamePaciente = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.lbl_GananciaHosp = new System.Windows.Forms.Label();
+            this.menuStrip1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // menuStrip1
+            // 
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolStripMenuItem1,
+            this.cargaMedicosToolStripMenuItem,
+            this.cargaPacientesToolStripMenuItem,
+            this.cargaEstudiosToolStripMenuItem,
+            this.registroResultadosToolStripMenuItem,
+            this.vistaGeneralToolStripMenuItem,
+            this.consultaToolStripMenuItem});
+            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.menuStrip1.Name = "menuStrip1";
+            this.menuStrip1.Size = new System.Drawing.Size(716, 24);
+            this.menuStrip1.TabIndex = 0;
+            this.menuStrip1.Text = "menuStrip1";
+            // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(129, 20);
+            this.toolStripMenuItem1.Text = "Carga Especialidades";
+            this.toolStripMenuItem1.Click += new System.EventHandler(this.toolStripMenuItem1_Click);
+            // 
+            // cargaMedicosToolStripMenuItem
+            // 
+            this.cargaMedicosToolStripMenuItem.Name = "cargaMedicosToolStripMenuItem";
+            this.cargaMedicosToolStripMenuItem.Size = new System.Drawing.Size(98, 20);
+            this.cargaMedicosToolStripMenuItem.Text = "Carga Medicos";
+            this.cargaMedicosToolStripMenuItem.Click += new System.EventHandler(this.cargaMedicosToolStripMenuItem_Click);
+            // 
+            // cargaPacientesToolStripMenuItem
+            // 
+            this.cargaPacientesToolStripMenuItem.Name = "cargaPacientesToolStripMenuItem";
+            this.cargaPacientesToolStripMenuItem.Size = new System.Drawing.Size(103, 20);
+            this.cargaPacientesToolStripMenuItem.Text = "Carga Pacientes";
+            this.cargaPacientesToolStripMenuItem.Click += new System.EventHandler(this.cargaPacientesToolStripMenuItem_Click);
+            // 
+            // cargaEstudiosToolStripMenuItem
+            // 
+            this.cargaEstudiosToolStripMenuItem.Name = "cargaEstudiosToolStripMenuItem";
+            this.cargaEstudiosToolStripMenuItem.Size = new System.Drawing.Size(97, 20);
+            this.cargaEstudiosToolStripMenuItem.Text = "Carga Estudios";
+            this.cargaEstudiosToolStripMenuItem.Click += new System.EventHandler(this.cargaEstudiosToolStripMenuItem_Click);
+            // 
+            // registroResultadosToolStripMenuItem
+            // 
+            this.registroResultadosToolStripMenuItem.Name = "registroResultadosToolStripMenuItem";
+            this.registroResultadosToolStripMenuItem.Size = new System.Drawing.Size(122, 20);
+            this.registroResultadosToolStripMenuItem.Text = "Registro Resultados";
+            this.registroResultadosToolStripMenuItem.Click += new System.EventHandler(this.registroResultadosToolStripMenuItem_Click);
+            // 
+            // vistaGeneralToolStripMenuItem
+            // 
+            this.vistaGeneralToolStripMenuItem.Name = "vistaGeneralToolStripMenuItem";
+            this.vistaGeneralToolStripMenuItem.Size = new System.Drawing.Size(87, 20);
+            this.vistaGeneralToolStripMenuItem.Text = "Vista General";
+            this.vistaGeneralToolStripMenuItem.Click += new System.EventHandler(this.vistaGeneralToolStripMenuItem_Click);
+            // 
+            // consultaToolStripMenuItem
+            // 
+            this.consultaToolStripMenuItem.Name = "consultaToolStripMenuItem";
+            this.consultaToolStripMenuItem.Size = new System.Drawing.Size(66, 20);
+            this.consultaToolStripMenuItem.Text = "Consulta";
+            this.consultaToolStripMenuItem.Click += new System.EventHandler(this.consultaToolStripMenuItem_Click);
+            // 
+            // dataGridView1
+            // 
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Location = new System.Drawing.Point(70, 80);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.Size = new System.Drawing.Size(439, 157);
+            this.dataGridView1.TabIndex = 1;
+            // 
+            // btn_DescendienteHI
+            // 
+            this.btn_DescendienteHI.Location = new System.Drawing.Point(70, 243);
+            this.btn_DescendienteHI.Name = "btn_DescendienteHI";
+            this.btn_DescendienteHI.Size = new System.Drawing.Size(144, 23);
+            this.btn_DescendienteHI.TabIndex = 2;
+            this.btn_DescendienteHI.Text = "Descendiente fecha";
+            this.btn_DescendienteHI.UseVisualStyleBackColor = true;
+            this.btn_DescendienteHI.Click += new System.EventHandler(this.btn_DescendienteHI_Click);
+            // 
+            // btn_EspecialidadHI
+            // 
+            this.btn_EspecialidadHI.Location = new System.Drawing.Point(343, 243);
+            this.btn_EspecialidadHI.Name = "btn_EspecialidadHI";
+            this.btn_EspecialidadHI.Size = new System.Drawing.Size(166, 23);
+            this.btn_EspecialidadHI.TabIndex = 3;
+            this.btn_EspecialidadHI.Text = "Especialidad";
+            this.btn_EspecialidadHI.UseVisualStyleBackColor = true;
+            this.btn_EspecialidadHI.Click += new System.EventHandler(this.btn_EspecialidadHI_Click);
+            // 
+            // btn_DescendienteEsp
+            // 
+            this.btn_DescendienteEsp.Location = new System.Drawing.Point(343, 478);
+            this.btn_DescendienteEsp.Name = "btn_DescendienteEsp";
+            this.btn_DescendienteEsp.Size = new System.Drawing.Size(166, 23);
+            this.btn_DescendienteEsp.TabIndex = 6;
+            this.btn_DescendienteEsp.Text = "Descendente cant pacientes";
+            this.btn_DescendienteEsp.UseVisualStyleBackColor = true;
+            this.btn_DescendienteEsp.Click += new System.EventHandler(this.btn_DescendienteEsp_Click);
+            // 
+            // btn_AscendenteEsp
+            // 
+            this.btn_AscendenteEsp.Location = new System.Drawing.Point(70, 478);
+            this.btn_AscendenteEsp.Name = "btn_AscendenteEsp";
+            this.btn_AscendenteEsp.Size = new System.Drawing.Size(144, 23);
+            this.btn_AscendenteEsp.TabIndex = 5;
+            this.btn_AscendenteEsp.Text = "Ascendente Ganancia";
+            this.btn_AscendenteEsp.UseVisualStyleBackColor = true;
+            this.btn_AscendenteEsp.Click += new System.EventHandler(this.btn_AscendenteEsp_Click);
+            // 
+            // dataGridView2
+            // 
+            this.dataGridView2.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView2.Location = new System.Drawing.Point(70, 315);
+            this.dataGridView2.Name = "dataGridView2";
+            this.dataGridView2.Size = new System.Drawing.Size(439, 157);
+            this.dataGridView2.TabIndex = 4;
+            // 
+            // txt_NameEsp
+            // 
+            this.txt_NameEsp.Location = new System.Drawing.Point(409, 54);
+            this.txt_NameEsp.Name = "txt_NameEsp";
+            this.txt_NameEsp.Size = new System.Drawing.Size(100, 20);
+            this.txt_NameEsp.TabIndex = 7;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(67, 64);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(147, 13);
+            this.label1.TabIndex = 8;
+            this.label1.Text = "Paciente HISTORIA CLINICA";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(67, 299);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(78, 13);
+            this.label2.TabIndex = 9;
+            this.label2.Text = "Especialidades";
+            // 
+            // txt_NamePaciente
+            // 
+            this.txt_NamePaciente.Location = new System.Drawing.Point(293, 54);
+            this.txt_NamePaciente.Name = "txt_NamePaciente";
+            this.txt_NamePaciente.Size = new System.Drawing.Size(100, 20);
+            this.txt_NamePaciente.TabIndex = 10;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(290, 38);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(88, 13);
+            this.label3.TabIndex = 11;
+            this.label3.Text = "Nombre paciente";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(406, 38);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(106, 13);
+            this.label4.TabIndex = 12;
+            this.label4.Text = "Nombre especialidad";
+            // 
+            // lbl_GananciaHosp
+            // 
+            this.lbl_GananciaHosp.AutoSize = true;
+            this.lbl_GananciaHosp.Location = new System.Drawing.Point(535, 531);
+            this.lbl_GananciaHosp.Name = "lbl_GananciaHosp";
+            this.lbl_GananciaHosp.Size = new System.Drawing.Size(100, 13);
+            this.lbl_GananciaHosp.TabIndex = 13;
+            this.lbl_GananciaHosp.Text = "Recaudacion total: ";
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(716, 553);
+            this.Controls.Add(this.lbl_GananciaHosp);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.txt_NamePaciente);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.txt_NameEsp);
+            this.Controls.Add(this.btn_DescendienteEsp);
+            this.Controls.Add(this.btn_AscendenteEsp);
+            this.Controls.Add(this.dataGridView2);
+            this.Controls.Add(this.btn_EspecialidadHI);
+            this.Controls.Add(this.btn_DescendienteHI);
+            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.menuStrip1);
+            this.MainMenuStrip = this.menuStrip1;
+            this.Name = "Form1";
+            this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
+            this.menuStrip1.ResumeLayout(false);
+            this.menuStrip1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+>>>>>>> main
         }
 
         #endregion
 
+<<<<<<< HEAD
         private Button button1;
         private Button button2;
         private DataGridView dataGridView1;
@@ -504,3 +767,29 @@
         private Button button14;
     }
 }
+=======
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem cargaMedicosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem cargaPacientesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem cargaEstudiosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem registroResultadosToolStripMenuItem;
+        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.Button btn_DescendienteHI;
+        private System.Windows.Forms.Button btn_EspecialidadHI;
+        private System.Windows.Forms.Button btn_DescendienteEsp;
+        private System.Windows.Forms.Button btn_AscendenteEsp;
+        private System.Windows.Forms.DataGridView dataGridView2;
+        private System.Windows.Forms.TextBox txt_NameEsp;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.TextBox txt_NamePaciente;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.ToolStripMenuItem vistaGeneralToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem consultaToolStripMenuItem;
+        private System.Windows.Forms.Label lbl_GananciaHosp;
+    }
+}
+
+>>>>>>> main

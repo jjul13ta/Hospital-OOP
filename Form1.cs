@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 using Microsoft.VisualBasic;
 using System.Diagnostics.Eventing.Reader;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.Button;
@@ -99,10 +100,131 @@ namespace Hoteleria
 
             #endregion Habitaciones
 
+=======
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace HospitalPrivado
+{
+    internal partial class Form1 : Form
+    {
+        Hospital Hospital = new Hospital();
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        public void ActualizarLBL()
+        {
+            lbl_GananciaHosp.Text = "Recaudacion total del hospital = " + Hospital.Ganancia.ToString();
+        }
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void toolStripMenuItem1_Click(object sender, EventArgs e) // Carga especialidades
+        {
+            CargaEspecialidad frm = new CargaEspecialidad(Hospital);
+            frm.Show();
+        }
+
+        private void cargaMedicosToolStripMenuItem_Click(object sender, EventArgs e) // Carga medicos
+        {
+            CargaMedico frm = new CargaMedico(Hospital);
+             frm.Show();
+        }
+
+        private void cargaPacientesToolStripMenuItem_Click(object sender, EventArgs e) // Carga pacientes
+        {
+            CargaPaciente frm = new CargaPaciente(Hospital);
+             frm.Show();
+        }
+
+        private void cargaEstudiosToolStripMenuItem_Click(object sender, EventArgs e) // Carga estudios
+        {
+             CargaEstudio frm = new CargaEstudio(Hospital);
+            frm.Show();
+        }
+
+        private void registroResultadosToolStripMenuItem_Click(object sender, EventArgs e) // Registro resultados
+        {
+             RegistroResultado frm = new RegistroResultado(Hospital);
+            frm.Show();
+        }
+
+        private void vistaGeneralToolStripMenuItem_Click(object sender, EventArgs e) // Vista general
+        {
+            VistaGeneral frm = new VistaGeneral(Hospital);
+            frm.Show();
+        }
+
+        private void btn_DescendienteHI_Click(object sender, EventArgs e)
+        {
+            if (txt_NamePaciente.Text == "")
+            {
+                MessageBox.Show("Ingrese el nombre del paciente.");
+                return;
+            }
+
+            var historia = Hospital.Pacientes
+                .Where(p => p.Nombre == txt_NamePaciente.Text)
+                .SelectMany(p => p.HistoriaClinica.Consultas)
+                .OrderByDescending(c => c.Fecha)
+                .Select(c => new
+                {
+                    Paciente = c.Paciente.Nombre,
+                    Medico = c.Medico.Nombre,
+                    Fecha = c.Fecha,
+                    OrdenMedica = c.OrdenMedica != null,
+                    Estudio = c.Estudio != null ? c.Estudio.Tipo : "Sin estudio",
+                    Duracion = c.Duracion
+                })
+                .ToList();
+
+            dataGridView1.DataSource = null;
+            dataGridView1.DataSource = historia;
+            ActualizarLBL();
+        }
+
+        private void btn_EspecialidadHI_Click(object sender, EventArgs e)
+        {
+            if (txt_NamePaciente.Text == "" || txt_NameEsp.Text == "")
+            {
+                MessageBox.Show("Ingrese el nombre del paciente y la especialidad.");
+                return;
+            }
+
+            var historia = Hospital.Pacientes
+                .Where(p => p.Nombre == txt_NamePaciente.Text)
+                .SelectMany(p => p.HistoriaClinica.Consultas)
+                .Where(c => c.Medico.Especialidades.Any(es => es.Nombre == txt_NameEsp.Text))
+                .Select(c => new
+                {
+                    Medico = c.Medico.Nombre,
+                    Fecha = c.Fecha,
+                    OrdenMedica = c.OrdenMedica != null,
+                    Estudio = c.Estudio != null ? c.Estudio.Tipo : "Sin estudio",
+                    Duracion = c.Duracion
+                })
+                .ToList();
+
+            dataGridView1.DataSource = null;
+            dataGridView1.DataSource = historia;
+            ActualizarLBL();
+>>>>>>> main
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
+<<<<<<< HEAD
 
         }
 
@@ -298,3 +420,36 @@ namespace Hoteleria
         }
     }
 
+=======
+            ActualizarLBL();
+        }
+
+        private void consultaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ConsultaMedica frm = new ConsultaMedica(Hospital);
+            frm.Show();
+        }
+
+       
+        private void btn_AscendenteEsp_Click(object sender, EventArgs e)
+        {
+            var lista = Hospital.Especialidades
+            .OrderBy(es => es.Ganancia)
+            .ToList();
+            
+            dataGridView2.DataSource = lista;
+            ActualizarLBL();
+        }
+
+        private void btn_DescendienteEsp_Click(object sender, EventArgs e)
+        {
+            var lista = Hospital.Especialidades
+           .OrderByDescending(es => es.Pacientes)
+            .ToList();
+
+            dataGridView2.DataSource = lista;
+            ActualizarLBL();
+        }
+    }
+}
+>>>>>>> main
